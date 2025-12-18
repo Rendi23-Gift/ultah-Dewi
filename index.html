@@ -3,142 +3,180 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Happy Birthday Sayang! ❤️</title>
+    <title>Untuk Dewi Marwah dari Rendi</title>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Sacramento&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@400;600&display=swap');
 
         body {
             margin: 0;
             padding: 0;
-            background-color: #ffe4e1;
-            font-family: 'Poppins', sans-serif;
             display: flex;
             justify-content: center;
             align-items: center;
-            height: 100vh;
-            overflow: hidden;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #fff1f2 0%, #ffd1dc 100%);
+            font-family: 'Quicksand', sans-serif;
+            color: #4a4a4a;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 20px 50px rgba(216, 27, 96, 0.15);
+            max-width: 550px;
+            width: 90%;
             text-align: center;
-        }
-
-        /* Overlay Awal */
-        #overlay {
-            position: fixed;
-            top: 0; left: 0; width: 100%; height: 100%;
-            background: #fff;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            z-index: 100;
-            transition: 1s;
-        }
-
-        button {
-            padding: 15px 30px;
-            font-size: 18px;
-            background: #ff6b81;
-            color: white;
-            border: none;
-            border-radius: 25px;
-            cursor: pointer;
-            box-shadow: 0 4px 15px rgba(255,107,129,0.4);
-        }
-
-        /* Konten Utama */
-        .container {
-            max-width: 400px;
-            padding: 20px;
-            background: rgba(255, 255, 255, 0.8);
-            border-radius: 20px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-            backdrop-filter: blur(5px);
-            z-index: 10;
-        }
-
-        .profile-img {
-            width: 150px;
-            height: 150px;
-            border-radius: 50%;
-            border: 5px solid #ff6b81;
-            object-fit: cover;
-            margin-bottom: 20px;
+            border: 2px solid #ff80ab;
+            position: relative;
+            margin: 20px;
         }
 
         h1 {
-            font-family: 'Sacramento', cursive;
-            font-size: 3rem;
-            color: #d63031;
-            margin: 0;
+            font-family: 'Dancing Script', cursive;
+            color: #d81b60;
+            font-size: 2.5rem;
+            margin-bottom: 5px;
         }
 
-        p {
-            color: #636e72;
-            line-height: 1.6;
+        .date {
+            font-weight: 600;
+            color: #ad1457;
+            margin-bottom: 25px;
+            font-size: 1.1rem;
         }
 
-        /* Animasi Hati Terbang */
-        .heart {
-            position: absolute;
-            color: #ff6b81;
-            font-size: 20px;
-            user-select: none;
-            pointer-events: none;
-            animation: moveHearts 4s linear forwards;
+        .poem-scroll {
+            max-height: 400px;
+            overflow-y: auto;
+            text-align: left;
+            padding: 20px;
+            background: #fff9fa;
+            border-radius: 15px;
+            line-height: 1.7;
+            border-left: 4px solid #f06292;
+            margin-bottom: 25px;
         }
 
-        @keyframes moveHearts {
-            0% { transform: translateY(100vh) rotate(0deg); opacity: 1; }
-            100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+        .poem-stanza { margin-bottom: 20px; font-style: italic; }
+
+        .btn-main {
+            background: linear-gradient(45deg, #f06292, #ec407a);
+            color: white;
+            border: none;
+            padding: 18px 35px;
+            font-size: 1.2rem;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+            box-shadow: 0 5px 15px rgba(236, 64, 122, 0.4);
         }
+
+        .btn-main:hover { transform: scale(1.05); filter: brightness(1.1); }
+
+        .signature {
+            margin-top: 25px;
+            font-size: 1.2rem;
+        }
+
+        .signature span {
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.8rem;
+            color: #d81b60;
+        }
+
+        /* Custom Scrollbar */
+        .poem-scroll::-webkit-scrollbar { width: 5px; }
+        .poem-scroll::-webkit-scrollbar-thumb { background: #f8bbd0; border-radius: 10px; }
     </style>
 </head>
 <body>
 
-    <div id="overlay">
-        <h2 style="font-family: 'Sacramento', cursive; font-size: 2.5rem;">Ada pesan buat kamu...</h2>
-        <button onclick="mulai()">Klik Disini ❤️</button>
+    <div class="card">
+        <h1>Selamat Ulang Tahun,<br>Dewi Marwah</h1>
+        <div class="date">18 Desember 2025</div>
+
+        <div class="poem-scroll">
+            <div class="poem-stanza">
+               
+                Di delapan belas Desember yang bersinar lembut,<br>
+                Tuhan menuliskan bahagia dengan namamu.<br>
+                Dua puluh delapan tahun kau belajar mencinta,<br>
+                Dengan hati yang hangat dan jiwa yang setia.
+            </div>
+            <div class="poem-stanza">
+               
+                Senyummu adalah rumah bagi lelahku,<br>
+                Tempat pulang paling tenang yang kutahu.<br>
+                Dalam diam, kau ajarkan arti sabar,<br>
+                Bahwa cinta tak selalu harus bicara.
+            </div>
+            <div class="poem-stanza">
+              
+                Jika hidup adalah perjalanan panjang,<br>
+                Izinkan aku berjalan di sampingmu.<br>
+                Menjaga mimpi, merawat harap,<br>
+                Dan menggenggam tanganmu saat dunia terasa berat.
+            </div>
+            <div class="poem-stanza">
+                
+                Di usia ini, semoga bahagiamu berlipat,<br>
+                Rezekimu lapang, doamu cepat dijawab.<br>
+                Semoga Tuhan selalu menjagamu,<br>
+                Seperti caraku belajar mencintaimu.
+            </div>
+            <div class="poem-stanza">
+            
+                Selamat ulang tahun, Dewi Marwah,<br>
+                Namamu kupeluk dalam setiap doa.<br>
+                Jika cinta boleh berjanji satu hal,<br>
+                Aku ingin ada di setiap ulang tahunmu.
+            </div>
+        </div>
+
+        <p>Kamu adalah hadiah terindah yang pernah aku terima.</p>
+
+        <div class="signature">
+            Dari yang selalu mengagumimu,<br>
+            <span>Rendi</span>
+        </div>
+
+        <br>
+        <button class="btn-main" id="playBtn" onclick="initCelebration()">Buka Ucapan & Kejutan! 💖</button>
     </div>
 
-    <audio id="musik" loop>
-        <source src="https://www.bensound.com/bensound-music/bensound-love.mp3" type="audio/mpeg">
+    <audio id="bgMusic" loop>
+        <source src="https://www.chosic.com/wp-content/uploads/2021/04/And-So-It-Begins-Inspired-By-Crush-Piano-Melody.mp3" type="audio/mpeg">
     </audio>
 
-    <div class="container">
-        <img src="https://via.placeholder.com/150" alt="Foto Sayang" class="profile-img">
-        <h1>Happy Birthday!</h1>
-        <p><b>Selamat ulang tahun, sayang...</b></p>
-        <p>Terima kasih sudah menjadi bagian terindah dalam hidupku. Semoga di usiamu yang baru, semua impianmu tercapai dan kita selalu bersama.</p>
-        <p style="font-family: 'Sacramento', cursive; font-size: 1.5rem;">I Love You More Than Words Can Say.</p>
-    </div>
-
     <script>
-        function mulai() {
-            // Sembunyikan Overlay
-            document.getElementById('overlay').style.opacity = '0';
-            setTimeout(() => {
-                document.getElementById('overlay').style.display = 'none';
-            }, 1000);
+        function initCelebration() {
+            // 1. Putar Musik Otomatis setelah interaksi
+            const music = document.getElementById('bgMusic');
+            music.play().catch(error => console.log("Audio play failed", error));
 
-            // Putar Musik
-            var audio = document.getElementById('musik');
-            audio.play();
+            // 2. Ubah teks tombol
+            document.getElementById('playBtn').innerHTML = "Sekali lagi! ✨";
 
-            // Mulai Animasi Hati
-            setInterval(createHeart, 300);
-        }
+            // 3. Efek Konfeti Beruntun
+            var count = 200;
+            var defaults = { origin: { y: 0.7 } };
 
-        function createHeart() {
-            const heart = document.createElement('div');
-            heart.classList.add('heart');
-            heart.innerHTML = '❤️';
-            heart.style.left = Math.random() * 100 + 'vw';
-            heart.style.animationDuration = Math.random() * 2 + 3 + 's';
-            heart.style.fontSize = Math.random() * 20 + 10 + 'px';
-            document.body.appendChild(heart);
+            function fire(particleRatio, opts) {
+                confetti({
+                    ...defaults,
+                    ...opts,
+                    particleCount: Math.floor(count * particleRatio)
+                });
+            }
 
-            setTimeout(() => {
-                heart.remove();
-            }, 5000);
+            fire(0.25, { spread: 26, startVelocity: 55 });
+            fire(0.2, { spread: 60 });
+            fire(0.35, { spread: 100, decay: 0.91, scalar: 0.8 });
+            fire(0.1, { spread: 120, startVelocity: 25, decay: 0.92, scalar: 1.2 });
+            fire(0.1, { spread: 120, startVelocity: 45 });
         }
     </script>
 </body>
